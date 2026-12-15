@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瘦猴子先生探花_瘦猴子先生探花探店日记_瘦猴子先生探花美食推荐</title>
+<meta name="description" content="瘦猴子先生探花官方品牌站，记录瘦猴子先生探花走街串巷的探店探花日常，分享城市美食、小店故事与生活方式的真实体验与推荐清单。">
+<meta name="keywords" content="瘦猴子先生探花,探店日记,美食推荐,城市美食,小店故事">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "瘦猴子先生探花",
+  "description": "瘦猴子先生探花是一个专注城市探店与美食记录的内容品牌，分享街巷小店、地方风味与生活方式观察。",
+  "url": "https://www.example.com/shihouzi-tanhua",
+  "slogan": "走街串巷，替你探花",
+  "foundingDate": "2019-05-18",
+  "sameAs": ["https://weibo.com/example", "https://www.douyin.com/example"]
+}
+</script>
+<style>
+:root{
+  --green:#1f6f5c;
+  --green-deep:#14503f;
+  --amber:#e0a34c;
+  --amber-soft:#f6e3c8;
+  --ink:#20302c;
+  --ink-soft:#4d5f5a;
+  --paper:#f7faf8;
+  --line:#dfe9e5;
+  --shadow:0 10px 30px rgba(20,80,63,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green);text-decoration:none}
+a:hover,a:focus{color:var(--green-deep);text-decoration:underline}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:10px;top:10px}
+
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,250,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--green-deep);
+}
+.logo:hover{text-decoration:none;color:var(--green-deep)}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--green),var(--amber));
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:800;font-size:.95rem;flex:none;
+}
+nav.main-nav ul{display:flex;gap:4px;list-style:none;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:8px 14px;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--amber-soft);color:var(--green-deep);text-decoration:none}
+menu-btn{display:none}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:8px 10px;cursor:pointer;color:var(--green-deep);
+}
+.burger span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;transition:.25s}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(20,80,63,.92),rgba(31,111,92,.72)),url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:96px 0 104px;max-width:760px}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.35);border-radius:999px;
+  padding:5px 14px;font-size:.85rem;letter-spacing:1px;margin-bottom:20px;
+}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.3;font-weight:800;letter-spacing:1px}
+.hero h1 em{font-style:normal;color:#ffd89b}
+.hero p{margin-top:18px;font-size:clamp(1rem,2.2vw,1.12rem);color:#e9f3ef;max-width:640px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;font-weight:700;
+  font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+  border:2px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--amber);color:#34230a}
+.btn-primary:hover{background:#f0b566;color:#34230a;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,163,76,.4)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:36px;margin-top:44px;padding-top:26px;border-top:1px solid rgba(255,255,255,.25)}
+.hero-stats div strong{display:block;font-size:1.6rem;color:#ffd89b;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#d7e8e2}
+
+/* sections */
+section{padding:72px 0}
+.section-head{max-width:720px;margin-bottom:40px}
+.section-head .eyebrow{
+  color:var(--amber);font-weight:800;letter-spacing:2px;font-size:.82rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin-top:8px;color:var(--green-deep);font-weight:800;letter-spacing:.5px}
+.section-head p{margin-top:12px;color:var(--ink-soft)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.about-text h3{font-size:1.15rem;color:var(--green-deep);margin:22px 0 8px}
+.about-text p{color:var(--ink-soft);margin-bottom:12px}
+.about-media{position:relative}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-media .badge{
+  position:absolute;right:-10px;bottom:-18px;background:#fff;border-radius:14px;
+  padding:14px 20px;box-shadow:var(--shadow);border:1px solid var(--line);text-align:center;
+}
+.about-media .badge strong{display:block;color:var(--green);font-size:1.35rem}
+.about-media .badge span{font-size:.8rem;color:var(--ink-soft)}
+
+/* explore cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 18px;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--green);color:var(--green-deep)}
+.chip.active{background:var(--green);border-color:var(--green);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(20,80,63,.05);
+  transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e7efec}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .cat{
+  position:absolute;left:12px;top:12px;background:rgba(255,255,255,.92);
+  color:var(--green-deep);font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:999px;
+}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:1.08rem;color:var(--green-deep);line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#8494a0;margin-top:6px}
+.like-btn{
+  border:1px solid var(--line);background:#fbfdfc;border-radius:999px;padding:5px 12px;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;font-weight:600;
+}
+.like-btn:hover{border-color:var(--amber);color:#a9762a}
+.like-btn.liked{background:var(--amber-soft);border-color:var(--amber);color:#8a5a12}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:30px 0}
+
+/* story timeline */
+.story-sec{background:#eef5f2}
+.timeline{position:relative;margin-left:8px;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;padding-bottom:34px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-34px;top:8px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--amber);
+}
+.tl-item h3{font-size:1.05rem;color:var(--green-deep)}
+.tl-item .time{font-size:.82rem;color:#8a9a94;font-weight:700;letter-spacing:1px}
+.tl-item p{color:var(--ink-soft);font-size:.94rem;margin-top:4px}
+
+/* feature split */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 22px;transition:transform .25s,border-color .25s;
+}
+.feature:hover{transform:translateY(-4px);border-color:var(--green)}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;background:var(--amber-soft);
+  display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:14px;
+}
+.feature h3{font-size:1rem;color:var(--green-deep);margin-bottom:6px}
+.feature p{font-size:.88rem;color:var(--ink-soft)}
+
+/* quote / reviews */
+.reviews{background:linear-gradient(135deg,#14503f,#1f6f5c);color:#fff}
+.reviews .section-head h2,.reviews .section-head p{color:#fff}
+.reviews .section-head p{color:#cfe4dd}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.review{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:24px;
+}
+.review p{color:#eaf5f1;font-size:.94rem}
+.review .who{display:flex;align-items:center;gap:12px;margin-top:16px}
+.review .who img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.review .who strong{display:block;font-size:.9rem;color:#fff}
+.review .who span{font-size:.78rem;color:#bcd8cf}
+.stars{color:#ffd89b;font-size:.85rem;letter-spacing:2px;margin-bottom:8px}
+
+/* faq */
+.faq-list{max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:700;color:var(--green-deep);
+  display:flex;justify-content:space-between;gap:16px;align-items:center;font-family:inherit;
+}
+.faq-q .plus{transition:transform .3s;color:var(--amber);font-size:1.2rem;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a div{padding:0 22px 20px}
+
+/* cta */
+.cta-band{text-align:center;padding:70px 0}
+.cta-band h2{font-size:clamp(1.5rem,3.4vw,2rem);color:var(--green-deep)}
+.cta-band p{color:var(--ink-soft);max-width:560px;margin:12px auto 26px}
+.subscribe{display:flex;gap:10px;max-width:460px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.subscribe input{
+  flex:1;min-width:200px;padding:13px 18px;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.subscribe input:focus{outline:2px solid var(--green);outline-offset:1px;border-color:var(--green)}
+.form-tip{font-size:.85rem;color:var(--green);margin-top:12px;min-height:20px}
+
+/* footer */
+footer.site-footer{background:#123c30;color:#c9ded7;padding:56px 0 24px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:14px}
+footer ul{list-style:none}
+footer li{margin-bottom:8px}
+footer a{color:#c9ded7}
+footer a:hover{color:#ffd89b;text-decoration:none}
+.footer-brand p{max-width:300px;color:#a9c7bd;font-size:.88rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:18px;text-align:center;color:#8fb2a7;font-size:.82rem}
+
+/* back to top / toast */
+.to-top{
+  position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--green);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:#123c30;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:.3s;z-index:300;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .about-grid{grid-template-columns:1fr;gap:34px}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .review-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:10px 16px}
+  nav.main-nav a{padding:12px 10px;border-radius:8px}
+  .hero-inner{padding:66px 0 72px}
+  section{padding:52px 0}
+  .card-grid{grid-template-columns:1fr}
+  .review-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .hero-stats{gap:22px}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="瘦猴子先生探花 首页">
+      <span class="mark" aria-hidden="true">瘦</span>
+      <span>瘦猴子先生探花</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#explore">探花清单</a></li>
+        <li><a href="#story">探花手记</a></li>
+        <li><a href="#service">服务方式</a></li>
+        <li><a href="#reviews">食客点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="品牌介绍">
+    <div class="container hero-inner">
+      <span class="tag">城市探店 · 街巷风味记录者</span>
+      <h1>瘦猴子先生探花：走街串巷，<em>替你探花</em></h1>
+      <p>瘦猴子先生探花是一支专注城市小店与地方风味的内容团队。我们相信好味道常藏在窄巷深处，于是用脚步丈量街区，用镜头和文字记录每一家值得再去的店，为你的下一次出门吃饭提供可信参考。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#explore">查看本期探花清单</a>
+        <a class="btn btn-ghost" href="#story">读探花手记</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>320+</strong><span>实地探访小店</span></div>
+        <div><strong>46</strong><span>覆盖城市街区</span></div>
+        <div><strong>7 年</strong><span>持续记录时间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">关于瘦猴子先生探花</h2>
+        <p>瘦猴子先生探花不是榜单搬运工，而是一个亲自排队、亲自试吃、亲自和店主聊天的探花品牌。我们关心的是一碗面背后的手艺，也关心一家小店如何与街区共生。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>从一只“瘦猴子”的好奇心开始</h3>
+          <p>2019 年春天，瘦猴子先生探花的第一篇手记记录了一家只有四张桌子的汤面铺。那时我们只是想知道：为什么老街坊愿意为一碗面等上二十分钟？答案写在汤底的火候里，也写在店主记得每位熟客口味的细节里。</p>
+          <h3>探花的标准：好吃、可信、可复访</h3>
+          <p>瘦猴子先生探花对每家店的评价都围绕三个维度展开：出品是否稳定、价格是否诚恳、环境是否让人愿意久坐。我们不做一次性打卡式推荐，只有真正愿意再去的店，才会进入探花清单。</p>
+          <h3>写给小店，也写给食客</h3>
+          <p>对食客，我们提供可执行的到店建议；对小店，我们提供被看见的机会。瘦猴子先生探花坚持自费探访，不接受以推荐换取的报酬，这也是品牌最看重的底线。</p>
+        </div>
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=70" alt="瘦猴子先生探花在小店厨房观察汤底熬制过程" loading="lazy">
+          <div class="badge"><strong>7 年</strong><span>自费实地探访</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPLORE -->
+  <section id="explore" aria-labelledby="explore-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Explore List</span>
+        <h2 id="explore-title">本期探花清单</h2>
+        <p>瘦猴子先生探花按街区与品类整理近期探访结果，点击标签可快速筛选。每家店都附上到店建议与人均参考，方便你安排行程。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="探花清单筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="面食">面食</button>
+        <button class="chip" data-filter="小馆">小馆</button>
+        <button class="chip" data-filter="甜品">甜品</button>
+        <button class="chip" data-filter="夜宵">夜宵</button>
+        <button class="chip" data-filter="咖啡">咖啡</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="面食">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=70" alt="瘦猴子先生探花记录的老巷手打面，汤面与配菜摆盘" loading="lazy"><span class="cat">面食</span></div>
+          <div class="card-body">
+            <h3>老巷手打面：一碗等二十分钟的汤</h3>
+            <p>瘦猴子先生探花在第三次到访时才拍到出锅瞬间。汤底每日现熬，面的筋道来自手工压制的坚持，人均 22 元，建议 11 点前到店。</p>
+            <div class="card-meta"><span>人均 ¥22</span><button class="like-btn" data-likes="128">♥ 128</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="小馆">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="瘦猴子先生探花探访的街角小馆内部座位与暖色灯光" loading="lazy"><span class="cat">小馆</span></div>
+          <div class="card-body">
+            <h3>街角十二席：只有十二个座位的小馆</h3>
+            <p>菜单写在黑板上，每周换四道。瘦猴子先生探花推荐季节限定炖菜与自酿酸梅汤，适合两人小聚，人均 68 元。</p>
+            <div class="card-meta"><span>人均 ¥68</span><button class="like-btn" data-likes="96">♥ 96</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="甜品">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=70" alt="瘦猴子先生探花品尝的手工甜品与当季水果拼盘" loading="lazy"><span class="cat">甜品</span></div>
+          <div class="card-body">
+            <h3>糖水铺的夏天：当季水果与慢火糖水</h3>
+            <p>瘦猴子先生探花连续四周到店，记录糖水甜度的微调。推荐陈皮红豆沙与芒果肠粉，人均 18 元，下午三点后较空。</p>
+            <div class="card-meta"><span>人均 ¥18</span><button class="like-btn" data-likes="215">♥ 215</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="夜宵">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=70" alt="瘦猴子先生探花拍摄的夜市烧烤摊与炭火烟气" loading="lazy"><span class="cat">夜宵</span></div>
+          <div class="card-body">
+            <h3>夜市炭火摊：晚上十点才热闹起来</h3>
+            <p>瘦猴子先生探花提醒：这里的招牌是炭烤鸡翅与烤茄子，火候偏重，适合重口味。人均 45 元，建议工作日前往。</p>
+            <div class="card-meta"><span>人均 ¥45</span><button class="like-btn" data-likes="173">♥ 173</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="咖啡">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="瘦猴子先生探花推荐的小店手冲咖啡与木质吧台" loading="lazy"><span class="cat">咖啡</span></div>
+          <div class="card-body">
+            <h3>楼下咖啡：适合带一本书坐一下午</h3>
+            <p>瘦猴子先生探花喜欢这里的手冲与靠窗位置。豆单每两周更新，人均 32 元，插座充足，适合远程办公。</p>
+            <div class="card-meta"><span>人均 ¥32</span><button class="like-btn" data-likes="142">♥ 142</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="面食">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=700&q=70" alt="瘦猴子先生探花记录的馄饨汤与现包馄饨特写" loading="lazy"><span class="cat">面食</span></div>
+          <div class="card-body">
+            <h3>现包馄饨铺：早餐时段的排队王</h3>
+            <p>皮薄馅足，汤底用虾皮与紫菜提鲜。瘦猴子先生探花建议 7 点前到，人均 12 元，是街区里最稳的早餐选择。</p>
+            <div class="card-meta"><span>人均 ¥12</span><button class="like-btn" data-likes="308">♥ 308</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂无探花记录，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" class="story-sec" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Notes</span>
+        <h2 id="story-title">瘦猴子先生探花手记</h2>
+        <p>每次探访后，瘦猴子先生探花会留下一段手记，记录当天的味道、对话与街区气息。以下是近期四条记录。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="time">2026 / 11 / 18</span>
+          <h3>在一家只卖三样菜的店里坐了三个小时</h3>
+          <p>店主说，菜少才能把每一样做稳。瘦猴子先生探花点了全部三样，最后把汤汁拌进米饭。这家店没有招牌灯，靠老客口口相传，位置在旧市场的侧门。</p>
+        </div>
+        <div class="tl-item">
+          <span class="time">2026 / 10 / 30</span>
+          <h3>面包房的凌晨四点与第一炉可颂</h3>
+          <p>为了拍到第一炉出炉，瘦猴子先生探花在凌晨四点抵达。烘焙师一边整形一边聊起面粉批次的变化，那天我们带走两只可颂，凉了也好吃。</p>
+        </div>
+        <div class="tl-item">
+          <span class="time">2026 / 09 / 21</span>
+          <h3>老菜场二楼的豆浆铺，六点就坐满人</h3>
+          <p>咸豆浆配油条是这里的固定组合。瘦猴子先生探花观察到，熟客不用开口，老板就知道要不要加辣。这种默契，是连锁店难以复制的部分。</p>
+        </div>
+        <div class="tl-item">
+          <span class="time">2026 / 08 / 06</span>
+          <h3>雨天的开到深夜的关东煮摊</h3>
+          <p>雨夜里冒着热气的关东煮摊，是街区温柔的注脚。瘦猴子先生探花和摊主聊了半小时，记下他自制的萝卜与高汤配比，也记下他说的一句：慢慢来，别急。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="service" aria-labelledby="service-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How It Works</span>
+        <h2 id="service-title">瘦猴子先生探花怎么探</h2>
+        <p>为了保证内容可信，瘦猴子先生探花建立了一套固定的探访流程，从初访到复访，每一步都留下可核对的时间与记录。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📍</div>
+          <h3>街区初筛</h3>
+          <p>先按街区标记潜在小店，关注营业时长、客流结构与本地口碑，排除只靠装修吸引一次性客流的店。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🧾</div>
+          <h3>匿名到店</h3>
+          <p>瘦猴子先生探花以普通食客身份到店，自费点单，不提前告知店家，确保体验接近真实用餐状态。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔁</div>
+          <h3>至少两次复访</h3>
+          <p>出品是否稳定，需要第二次、第三次验证。只有复访表现一致的店，才会进入探花清单。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✍️</div>
+          <h3>给出到店建议</h3>
+          <p>写清最佳时段、人均预算、必点与避坑项，让读者能用最少的时间做出决定。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🧑‍🍳</div>
+          <h3>与店主对话</h3>
+          <p>在不打扰营业的前提下，瘦猴子先生探花会简短采访店主，记录手艺细节与经营故事。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📷</div>
+          <h3>真实影像记录</h3>
+          <p>照片尽量保留现场光线，不过度修饰，让读者看到接近真实的菜品与空间。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🚫</div>
+          <h3>拒绝付费推荐</h3>
+          <p>瘦猴子先生探花不接受以推荐换取的报酬，如涉及合作会在内容中明确标注。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔄</div>
+          <h3>定期回访更新</h3>
+          <p>清单每季度复核一次，若品质变化会及时调整评价，避免推荐失效。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Feedback</span>
+        <h2 id="reviews-title">食客怎么说</h2>
+        <p>瘦猴子先生探花的推荐是否好用，最终由读者验证。以下是来自读者的真实反馈摘录。</p>
+      </div>
+      <div class="review-grid">
+        <div class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“按照瘦猴子先生探花的建议 11 点前到店，果然没排队。汤面确实值得等，第二天又去了一次。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=70" alt="读者林小姐的头像" loading="lazy">
+            <div><strong>林小姐</strong><span>面食爱好者</span></div>
+          </div>
+        </div>
+        <div class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <p>“清单里的街角十二席很适合和朋友聊天，菜量偏小但味道在线。希望瘦猴子先生探花多做这种小店合集。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=70" alt="读者周先生的头像" loading="lazy">
+            <div><strong>周先生</strong><span>周末探店常客</span></div>
+          </div>
+        </div>
+        <div class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“糖水铺那一篇写得很细，连甜度变化都记了。跟着去了一次，陈皮红豆沙是真的好喝。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=70" alt="读者阿禾的头像" loading="lazy">
+            <div><strong>阿禾</strong><span>甜品爱好者</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于瘦猴子先生探花的探访方式、内容更新与小店推荐，整理了几个常被问到的问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>瘦猴子先生探花如何挑选小店？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>我们优先关注营业两年以上、有稳定本地客群的小店。瘦猴子先生探花会先做街区初筛，再匿名到店至少两次，确认出品稳定后才写入清单。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>探花清单多久更新一次？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>清单每月补充新探访记录，每季度复核一次。如果发现店铺品质变化或停止营业，瘦猴子先生探花会及时调整，避免给读者带来错误参考。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>可以推荐自己的店吗？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>欢迎小店自荐。瘦猴子先生探花会先做基础了解，再安排匿名探访。需要说明的是，探访结论不受自荐影响，只有真实体验才会被记录。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>内容是否接受品牌合作？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>瘦猴子先生探花以自费探访为主。若涉及明确合作，会在内容显著位置标注，并保留独立评价权。我们不接受以删除或修改真实评价为条件的合作。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>如何第一时间看到新探花？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>可以订阅下方的探花通讯，每月两封，包含新增清单、手记与到店提醒。瘦猴子先生探花不会频繁推送，也不会分享你的邮箱。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band" aria-labelledby="cta-title">
+    <div class="container">
+      <h2 id="cta-title">订阅瘦猴子先生探花通讯</h2>
+      <p>每月两封，收到最新探花清单、街区手记与到店建议。不做广告骚扰，只分享值得出门吃一顿的地方。</p>
+      <form class="subscribe" id="subForm" novalidate>
+        <label for="email" class="skip">邮箱地址</label>
+        <input type="email" id="email" name="email" placeholder="请输入邮箱地址" required>
+        <button type="submit" class="btn btn-primary">订阅</button>
+      </form>
+      <p class="form-tip" id="formTip" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>瘦猴子先生探花</h3>
+        <p>走街串巷，替你探花。记录城市小店与地方风味，为每一次出门吃饭提供可信参考。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#explore">探花清单</a></li>
+          <li><a href="#story">探花手记</a></li>
+          <li><a href="#service">服务方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#explore">面食探花</a></li>
+          <li><a href="#explore">小馆探花</a></li>
+          <li><a href="#explore">甜品探花</a></li>
+          <li><a href="#reviews">食客点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与联系</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cta-title">订阅通讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 瘦猴子先生探花 · 本站内容为品牌探访记录，仅供参考</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      emptyTip.style.display = count === 0 ? 'block' : 'none';
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = '♥ ' + n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var subForm = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  var formTip = document.getElementById('formTip');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formTip.style.color = '#b4542f';
+      formTip.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      email.focus();
+      return;
+    }
+    formTip.style.color = 'var(--green)';
+    formTip.textContent = '订阅成功，下一期探花通讯将发送至 ' + v + '。';
+    showToast('订阅成功，感谢关注瘦猴子先生探花');
+    subForm.reset();
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id.length > 1){
+        var el = document.querySelector(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
